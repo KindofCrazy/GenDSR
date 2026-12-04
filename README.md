@@ -1,6 +1,6 @@
 # GenDSR: Transferring Representations from Video Generation Models for Dynamic Spatial Reasoning
 
-[Paper (arXiv)](https://arxiv.org/abs/2610.41314) · [arXiv PDF](https://arxiv.org/pdf/2610.41314) · [Repository PDF](paper.pdf)
+[Paper (arXiv)](https://arxiv.org/abs/2610.41314)
 
 ## Abstract
 
